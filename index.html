@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore Everdeep, a pixel-art sandbox adventure.">
+  <meta name="theme-color" content="#17232c">
+  <title>EVERDEEP — A World Beneath</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark">◆</span> EVERDEEP</a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="nav">
+      <a href="#world">The World</a>
+      <a href="#features">Features</a>
+      <a href="#controls">Controls</a>
+      <a href="#download" class="nav-cta">Get the game</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-glow"></div>
+      <div class="hero-content">
+        <p class="eyebrow">A PIXEL-ART SANDBOX ADVENTURE</p>
+        <h1>EVER<span>DEEP</span></h1>
+        <p class="hero-copy">Build your home. Explore the unknown. See how deep your world goes.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#download">Explore Everdeep <span>↗</span></a>
+          <a class="button secondary" href="#world">Discover the world</a>
+        </div>
+        <p class="version">CURRENT BUILD · EVERDEEP V91</p>
+      </div>
+      <div class="pixel-landscape" aria-hidden="true">
+        <div class="moon"></div><div class="mountain m1"></div><div class="mountain m2"></div>
+        <div class="ridge"></div><div class="ground"></div>
+        <div class="tree tree-one"><i></i></div><div class="tree tree-two"><i></i></div>
+        <div class="torch"><i></i></div>
+        <div class="cave"><span></span></div>
+      </div>
+      <a class="scroll-cue" href="#world">SCROLL TO EXPLORE ↓</a>
+    </section>
+
+    <section class="intro section" id="world">
+      <div class="section-kicker">01 / THE WORLD</div>
+      <div class="intro-grid">
+        <div>
+          <h2>A world made<br>to be <em>discovered.</em></h2>
+        </div>
+        <div class="intro-text">
+          <p>Everdeep is a 2D, block-based sandbox adventure. Travel across changing landscapes, gather materials, craft useful gear, and venture underground into winding caves.</p>
+          <p>Every journey is yours to shape — whether you spend your time building, exploring, farming, or preparing for what comes after sunset.</p>
+        </div>
+      </div>
+      <div class="biomes">
+        <article class="biome-card plains"><div class="biome-art">☀</div><h3>Plains</h3><p>Open ground and room to begin.</p></article>
+        <article class="biome-card forest"><div class="biome-art">♠</div><h3>Forest</h3><p>Trees, wildlife, and resources.</p></article>
+        <article class="biome-card desert"><div class="biome-art">◇</div><h3>Desert</h3><p>Warm sands and rocky terrain.</p></article>
+        <article class="biome-card snow"><div class="biome-art">❄</div><h3>Snow</h3><p>Cold landscapes and snowy ground.</p></article>
+      </div>
+    </section>
+
+    <section class="features section" id="features">
+      <div class="section-kicker">02 / MAKE IT YOURS</div>
+      <div class="section-heading"><h2>More than<br><em>just digging.</em></h2><p>Find your own rhythm in a world full of things to make, places to see, and systems to master.</p></div>
+      <div class="feature-grid">
+        <article class="feature"><span class="feature-icon">▦</span><h3>Build & craft</h3><p>Mine blocks, gather materials, craft tools, and create a place to call home.</p></article>
+        <article class="feature"><span class="feature-icon">⌁</span><h3>Explore below</h3><p>Discover underground caves, ore deposits, mossy stone, and glowing crystals.</p></article>
+        <article class="feature"><span class="feature-icon">◷</span><h3>Survive the cycle</h3><p>Keep an eye on health and hunger as day turns to night and weather changes.</p></article>
+        <article class="feature"><span class="feature-icon">♧</span><h3>Grow & gather</h3><p>Farm crops, meet wandering animals, and collect resources from the world.</p></article>
+        <article class="feature"><span class="feature-icon">⌖</span><h3>Find your way</h3><p>Use the map and journal to keep track of your exploration and discoveries.</p></article>
+        <article class="feature"><span class="feature-icon">✧</span><h3>Play your way</h3><p>Choose Survival for a challenge or Creative mode to build freely.</p></article>
+      </div>
+    </section>
+
+    <section class="controls section" id="controls">
+      <div class="section-kicker">03 / QUICK KEYS</div>
+      <div class="controls-layout">
+        <div><h2>Your adventure.<br><em>Your controls.</em></h2><p class="muted">A quick reference for the keyboard shortcuts shown in the game.</p></div>
+        <div class="key-list">
+          <div><kbd>E</kbd><span>Open inventory</span></div>
+          <div><kbd>J</kbd><span>Open journal</span></div>
+          <div><kbd>T</kbd><span>Toggle torch</span></div>
+          <div><kbd>X</kbd><span>Offhand light / close overlay</span></div>
+          <div><kbd>F3</kbd><span>Switch game mode</span></div>
+          <div><kbd>F4</kbd><span>Open Creative Catalogue</span></div>
+          <div><kbd>F5</kbd><span>Save game</span></div>
+          <div><kbd>F6</kbd><span>Export</span></div>
+          <div><kbd>M</kbd><span>Open map</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="download section" id="download">
+      <div class="download-panel">
+        <div class="section-kicker">04 / BEGIN YOUR JOURNEY</div>
+        <h2>The world<br>is waiting <em>below.</em></h2>
+        <p>Everdeep V91 is a Python game built with Pygame. Download the source and run it on a computer with Python and Pygame installed.</p>
+        <a class="button primary" href="Everdeep_V91.py" download>Download game source <span>↓</span></a>
+        <p class="small-note">This is the desktop game source, not a browser-playable version.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#home"><span class="brand-mark">◆</span> EVERDEEP</a><span>Made for explorers, builders, and the curious.</span><a href="#home">BACK TO TOP ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
