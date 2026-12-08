@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101812">
+  <title>Everdeep V52 — Pixel-Art Sandbox Showcase</title>
+  <meta name="description" content="Explore Everdeep V52: biomes, soundtrack, rendered Pygame gameplay, pixel-art items, and the Creative Catalogue.">
+  <meta property="og:title" content="Everdeep V52 — Pixel-Art Sandbox Showcase">
+  <meta property="og:description" content="Explore the world of Everdeep V52.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-backdrop" id="heroBackdrop" role="img" aria-label="Forest biome backdrop"></div>
+      <div class="hero-scrim"></div>
+      <div class="container hero-content">
+        <p class="eyebrow">Everdeep V52 Build Showcase</p>
+        <h1>EVERDEEP <span>V52</span></h1>
+        <p class="hero-copy">A world beneath your feet — updated from V51 with new features, bundled Pygame assets, and V51 save compatibility.</p>
+        <div class="biome-picker" aria-label="Choose a biome">
+          <button class="biome-button active" data-biome="forest" aria-pressed="true">Forest Biome</button>
+          <button class="biome-button" data-biome="desert" aria-pressed="false">Desert Biome</button>
+          <button class="biome-button" data-biome="snow" aria-pressed="false">Snow Biome</button>
+        </div>
+        <p class="biome-note" id="biomeNote">Oak, birch &amp; spruce woodlands with smooth border fades.</p>
+      </div>
+      <div class="hero-bottom"></div>
+    </section>
+
+    <section class="section container" id="renders">
+      <div class="section-heading">
+        <p class="eyebrow">A closer look</p>
+        <h2>Live Engine Renders</h2>
+      </div>
+      <div class="render-grid">
+        <figure class="media-card">
+          <div class="image-frame">
+            <img src="assets/everdeep_v52_world_showcase.png" alt="Everdeep V52 rendered world scene" data-fallback="world">
+          </div>
+          <figcaption>Continuous 2-block beds &amp; doors, wood/stone walls on the tree layer, climbable ladder, multi-stage crops, fenced cow pen, burning zombie, skeleton, and 8-slot hotbar with inventory button.</figcaption>
+        </figure>
+        <figure class="media-card">
+          <div class="image-frame">
+            <img src="assets/everdeep_v52_creative_catalogue.png" alt="Everdeep V52 Creative Mode Catalogue" data-fallback="catalogue">
+          </div>
+          <figcaption>Categorized, searchable Creative Catalogue exposing all 113 registered blocks &amp; items alongside the 4-slot armour display.</figcaption>
+        </figure>
+      </div>
+      <figure class="media-card item-card">
+        <div class="image-frame">
+          <img src="assets/everdeep_v52_item_sheet.png" alt="Everdeep V52 complete 69-item pixel-art registry" data-fallback="items">
+        </div>
+        <figcaption>Complete 16×16 pixel-art overhaul across all 69 items: snowball &amp; green slimeball, coal, raw iron/gold, 5-tier tools, and 16 armour pieces.</figcaption>
+      </figure>
+    </section>
+
+    <section class="feature-section">
+      <div class="container section">
+        <div class="section-heading">
+          <p class="eyebrow">Version highlights</p>
+          <h2>What's New in V52</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card"><span class="feature-icon" aria-hidden="true">▦</span><h3>Tree-Layer Building &amp; Fences</h3><p>Chests, furnaces, crafting tables, wood/stone walls, ladders, and animal-trapping fences live cleanly on the tree layer.</p></article>
+          <article class="feature-card"><span class="feature-icon" aria-hidden="true">⚒</span><h3>5-Tier Tool &amp; Ore Progression</h3><p>Wood, Stone, Iron, Gold, and Diamond pickaxes, axes, shovels, and swords paired with raw iron/gold smelting.</p></article>
+          <article class="feature-card"><span class="feature-icon" aria-hidden="true">⬡</span><h3>Full 16-Piece Armour System</h3><p>Leather, Gold, Iron, and Diamond helmets, chestplates, leggings, and boots with real damage reduction.</p></article>
+          <article class="feature-card"><span class="feature-icon" aria-hidden="true">✧</span><h3>Creative Catalogue &amp; 8-Slot HUD</h3><p>113 auto-registered blocks and items across 12 searchable tabs, plus an 8-slot hotbar and Minecraft-style inventory button.</p></article>
+          <article class="feature-card"><span class="feature-icon" aria-hidden="true">✦</span><h3>Visual &amp; Mob Overhaul</h3><p>69 crisp pixel-art items, green-recolored slimeballs, continuous 2-block beds and doors, and burning zombies &amp; skeletons.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container soundtrack-section" id="soundtrack">
+      <div class="section-heading with-icon">
+        <span class="sound-icon" aria-hidden="true">♫</span>
+        <div><p class="eyebrow">Listen in</p><h2>Bundled Soundtrack</h2></div>
+      </div>
+      <div class="track-grid">
+        <article class="track-card"><div class="track-top"><span class="track-number">01</span><div><h3>Title Theme</h3><p>Menu Screen</p></div></div><audio controls preload="none" src="assets/music.menu.beginning_2.ogg"></audio><p class="asset-note">Add <code>music.menu.beginning_2.ogg</code> to the assets folder.</p></article>
+        <article class="track-card"><div class="track-top"><span class="track-number">02</span><div><h3>Overworld Day</h3><p>Daytime Exploration</p></div></div><audio controls preload="none" src="assets/music.game.subwoofer_lullaby.ogg"></audio><p class="asset-note">Add <code>music.game.subwoofer_lullaby.ogg</code> to the assets folder.</p></article>
+        <article class="track-card"><div class="track-top"><span class="track-number">03</span><div><h3>Overworld Night</h3><p>Night &amp; Caves</p></div></div><audio controls preload="none" src="assets/music.game.mice_on_venus.ogg"></audio><p class="asset-note">Add <code>music.game.mice_on_venus.ogg</code> to the assets folder.</p></article>
+      </div>
+    </section>
+  </main>
+  <footer><div class="container footer-inner"><span class="footer-mark">EVERDEEP <b>V52</b></span><span>Pixel worlds. Endless possibilities.</span></div></footer>
+</body>
+</html>
